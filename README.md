@@ -1,3 +1,3 @@
 # YerrampalliTV
 
-Official repository for the YerrampalliTV Android App.
+Repository for the YerrampalliTV Android App.
